@@ -8,7 +8,7 @@ This project is under active development. Public builds are **test releases** an
 
 ## Download
 
-Get test builds from the **[Releases page](https://github.com/ricthot/Janes-FA18-REBORN-Public/releases)**.
+Get test builds from the **[Releases page](https://github.com/197-e/Janes-FA18-REBORN-Public/releases)**.
 
 - Download the build attached to a release (when one is available).
 - Read that release's notes for installation instructions, requirements, and known issues.
@@ -18,11 +18,11 @@ Get test builds from the **[Releases page](https://github.com/ricthot/Janes-FA18
 
 ## Report a bug
 
-Found a problem in a test release? **[Submit a Bug Report](https://github.com/ricthot/Janes-FA18-REBORN-Public/issues/new/choose)**.
+Found a problem in a test release? **[Submit a Bug Report](https://github.com/197-e/Janes-FA18-REBORN-Public/issues/new/choose)**.
 
 Before reporting:
 
-1. Check [existing issues](https://github.com/ricthot/Janes-FA18-REBORN-Public/issues) to avoid duplicates.
+1. Check [existing issues](https://github.com/197-e/Janes-FA18-REBORN-Public/issues) to avoid duplicates.
 2. Confirm which REBORN release you tested.
 3. Describe what went wrong, what you expected, and how to reproduce it.
 4. Include your Windows version, graphics card, and relevant game settings.
