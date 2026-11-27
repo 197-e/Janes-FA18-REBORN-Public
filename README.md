@@ -1,4 +1,4 @@
-![Jane's F/A-18 REBORN](banner.png)
+![Jane's F/A-18 REBORN](Banner.png)
 # Jane's F/A-18 REBORN
 
 **Public test releases and bug reports**
